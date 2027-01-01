@@ -1,0 +1,10 @@
+{
+  "name": "flip-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Track each car you buy, fix and flip. Check a deal before you bid. No build step.",
+  "scripts": {
+    "test": "node --test tests/calc.test.js"
+  },
+  "license": "MIT"
+}

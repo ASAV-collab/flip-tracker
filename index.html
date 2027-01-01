@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Flip Tracker</title>
+  <meta name="theme-color" content="#0b0f17">
+  <meta name="description" content="Track each car you buy, fix and flip: costs, sale price and profit. Check a deal before you bid. Works offline.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand"><span class="logo">🚗</span> Flip Tracker</a>
+    <a href="#/settings" class="btn small top-right" aria-label="Settings">⚙</a>
+  </header>
+
+  <nav class="tabs">
+    <a href="#/" id="tab-cars" class="tab">My cars</a>
+    <a href="#/check" id="tab-check" class="tab">Good deal?</a>
+  </nav>
+
+  <div id="update-banner" class="banner" hidden>
+    A new version is ready. <button id="btn-reload" class="btn small">Update now</button>
+  </div>
+
+  <main id="view"></main>
+
+  <p class="muted small center foot">Flip Tracker is not linked to any auction. Your cars and numbers stay on this device.</p>
+
+  <script src="js/calc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
